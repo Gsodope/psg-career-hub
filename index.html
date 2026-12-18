@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07152d">
+  <title>PSG Career Hub — FM27</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">P</span><span><b>CAREER HUB</b><small>PARIS · FM27</small></span></a>
+    <div class="season-switch"><label for="seasonSelect">SAISON ACTIVE</label><select id="seasonSelect"></select><button class="text-btn" id="addSeason">＋ Nouvelle saison</button></div>
+    <nav>
+      <button class="nav-link active" data-view="overview"><span>◫</span> Vue d’ensemble</button>
+      <button class="nav-link" data-view="matches"><span>▦</span> Calendrier</button>
+      <button class="nav-link" data-view="squad"><span>♙</span> Effectif</button>
+      <button class="nav-link" data-view="shortlist"><span>⌕</span> Shortlist mercato</button>
+      <button class="nav-link" data-view="archive"><span>◷</span> Archives saisons</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="save-state"><i></i> Sauvegarde locale active</div><button class="nav-link" id="exportBtn"><span>⇩</span> Exporter les données</button><label class="nav-link import-label"><span>⇧</span> Importer une sauvegarde<input type="file" id="importFile" accept="application/json"></label></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div class="crumb">PROJET CARRIÈRE <span>/</span> <b id="crumbView">VUE D’ENSEMBLE</b></div><div class="top-actions"><span class="season-pill" id="seasonPill">2026 / 2027</span><span class="avatar">PSG</span></div></header>
+    <section class="page" id="app"></section>
+    <footer>PSG CAREER HUB <span>·</span> Football Manager 2027 <span>·</span> Données saisies manuellement</footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
